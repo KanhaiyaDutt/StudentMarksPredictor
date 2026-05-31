@@ -2,6 +2,9 @@
 
 A Machine Learning project that predicts a student's exam score based on academic and lifestyle factors using regression models.
 
+## 🌐 Live Demo
+
+🔗 **Try the app:** https://studentmarkspredictor-6m37ezm3g9jiu5vgatsriz.streamlit.app/
 ## 🚀 Features
 
 The model predicts exam scores using:
